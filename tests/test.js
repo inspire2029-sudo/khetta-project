@@ -1,0 +1,13 @@
+const L=require('../logic.js');let ok=0,bad=0;
+const t=(n,f)=>{try{f();ok++;console.log('✓',n)}catch(e){bad++;console.log('✗',n,'→',e.message)}};
+const eq=(a,b,m)=>{if(a!==b)throw new Error((m||'')+' توقعت '+b+' طلع '+a)};
+const NOW=Date.now(),H=36e5;
+t('اسم فاضي أو مسافات بس',()=>{eq(!!L.validate('',NOW+H,3,NOW),true);eq(!!L.validate('   ',NOW+H,3,NOW),true)});
+t('ساعات صفر/سالب/NaN/أكتر من ٢٠٠',()=>[0,-1,NaN,201,Infinity].forEach(h=>eq(!!L.validate('x',NOW+H,h,NOW),true,'h='+h)));
+t('ميعاد فات أو غير صالح',()=>{eq(!!L.validate('x',NOW-1,3,NOW),true);eq(!!L.validate('x',NaN,3,NOW),true)});
+t('مدخلات سليمة تعدّي',()=>eq(L.validate('تقرير',NOW+H,3,NOW),''));
+t('مجموع الخطوات = الساعات المطلوبة',()=>[0.5,1,2.5,3,7,13.3,200].forEach(h=>{const s=L.split(h).reduce((a,x)=>a+x.h,0);if(Math.abs(s-h)>0.011)throw new Error('h='+h+' المجموع='+s)}));
+t('شغلة من غير خطوات مش «خلصت»',()=>eq(L.verdict({due:NOW+H,steps:[]},NOW)[1].includes('خلصت'),false));
+t('بيانات تالفة من التخزين متبوّظش الصفحة',()=>{const r=L.clean([null,{title:'x'},{title:'ok',due:1,steps:[{n:'a',h:1,done:false},{n:5}]},'junk']);eq(r.length,1);eq(r[0].steps.length,1)});
+t('٥ ساعات شغل و٥٣ دقيقة = مش هتلحق',()=>eq(L.verdict({due:NOW+53*6e4,steps:[{n:'a',h:5,done:false}]},NOW)[1],'✕ مش هتلحق'));
+console.log(`\n${ok} نجح، ${bad} فشل`);process.exit(bad?1:0);

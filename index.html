@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>خطّة — هتلحق الميعاد ولا لأ؟</title>
+<style>
+:root{--bg:#f5f5f7;--cd:#fff;--tx:#1d1d1f;--mu:#6e6e73;--ln:#d2d2d7;--ac:#0071e3;--ok:#248a3d;--wa:#c93400;--bd:#d70015;--nv:rgba(245,245,247,.78);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--cd:#1c1c1e;--tx:#f5f5f7;--mu:#98989d;--ln:#38383a;--ac:#2997ff;--ok:#30d158;--wa:#ff9f0a;--bd:#ff453a;--nv:rgba(0,0,0,.78)}}
+:root[data-theme="dark"]{--bg:#000;--cd:#1c1c1e;--tx:#f5f5f7;--mu:#98989d;--ln:#38383a;--ac:#2997ff;--ok:#30d158;--wa:#ff9f0a;--bd:#ff453a;--nv:rgba(0,0,0,.78)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.55 -apple-system,"SF Pro Text","SF Arabic","Segoe UI",Tahoma,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--nv);backdrop-filter:saturate(180%) blur(20px)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--nv);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--ln)}
+.hd{max-width:720px;margin:auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
+.hd b{font-size:21px;letter-spacing:-.3px;flex:1}
+.seg{display:flex;background:var(--ln);border-radius:9px;padding:2px}
+.seg button{border:0;background:none;color:var(--tx);font:inherit;font-size:14px;padding:5px 14px;border-radius:7px;cursor:pointer}
+.seg .on{background:var(--cd);box-shadow:0 1px 3px rgba(0,0,0,.2);font-weight:600}
+.ic{border:0;background:none;font-size:18px;cursor:pointer;color:var(--tx)}
+main{max-width:720px;margin:auto;padding:20px 16px 60px}
+.cd{background:var(--cd);border-radius:22px;padding:20px;margin-bottom:16px;box-shadow:0 2px 14px rgba(0,0,0,.05)}
+h1{font-size:34px;line-height:1.15;margin:8px 0 4px;letter-spacing:-.5px}
+h2{font-size:21px;margin:0 0 12px}
+.mu{color:var(--mu);font-size:15px}
+.hero{background:linear-gradient(135deg,#0a84ff,#5e5ce6);color:#fff}
+.hero .mu{color:rgba(255,255,255,.8)}
+.big{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;margin:6px 0}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--ln);border-radius:12px;background:var(--bg);color:var(--tx);margin-bottom:10px;outline:0}
+input:focus,textarea:focus{border-color:var(--ac);box-shadow:0 0 0 3px rgba(0,113,227,.25)}
+.row{display:flex;gap:10px}.row>*{flex:1;min-width:0}
+.btn{border:0;background:var(--ac);color:#fff;font:inherit;font-weight:600;padding:12px 22px;border-radius:980px;cursor:pointer;width:100%}
+.btn:active{opacity:.7}.btn.g{background:var(--ln);color:var(--tx)}.btn.w{background:#fff;color:#0a58ca}
+.sm{width:auto;padding:6px 14px;font-size:14px}
+.er{color:var(--bd);font-size:14px;min-height:20px;margin:0 0 6px}
+.bdg{font-size:13px;font-weight:700;padding:3px 10px;border-radius:980px;white-space:nowrap}
+.ok{color:var(--ok);background:rgba(48,209,88,.14)}.warn{color:var(--wa);background:rgba(255,159,10,.16)}.bad{color:var(--bd);background:rgba(255,69,58,.14)}.dn{color:var(--mu);background:var(--ln)}
+.th{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.th b{font-size:19px;overflow-wrap:anywhere}
+.pb{height:6px;background:var(--ln);border-radius:9px;overflow:hidden;margin:10px 0}
+.pb i{display:block;height:100%;background:var(--ac);transition:width .4s}
+.st{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--ln)}
+.st span{flex:1;overflow-wrap:anywhere}.st.d span{text-decoration:line-through;color:var(--mu)}
+.ck{width:26px;height:26px;border-radius:50%;border:2px solid var(--ln);background:none;color:#fff;cursor:pointer;flex:none}
+.ck.on{background:var(--ok);border-color:var(--ok)}
+.x{border:0;background:none;color:var(--mu);cursor:pointer;font-size:16px}
+.as{display:flex;gap:8px;margin-top:8px}.as input{margin:0}
+.stars button{border:0;background:none;font-size:34px;cursor:pointer;opacity:.3;padding:0 3px}.stars .on{opacity:1}
+.ch{display:flex;gap:8px;margin-bottom:12px}.ch button{flex:1;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit;padding:10px;border-radius:12px;cursor:pointer}.ch .on{border-color:var(--ac);background:var(--ac);color:#fff}
+#toast{position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:#1d1d1f;color:#fff;padding:10px 20px;border-radius:980px;font-size:15px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:20}
+</style></head><body>
+<header><div class="hd"><b>خطّة</b>
+<div class="seg"><button class="on" data-act="tab" data-v="p">خطتي</button><button data-act="tab" data-v="f">رأيك</button></div>
+<button class="ic" data-act="theme" aria-label="الوضع">◐</button></div></header>
+<main>
+<section id="p">
+<h1>هتلحق الميعاد؟</h1>
+<p class="mu">اكتب شغلك وميعاده، وخطّة تقسّمه خطوات وتقولك بصراحة هتلحق ولا لأ.</p>
+<div class="cd hero" id="focus"></div>
+<div class="cd"><h2>شغلة جديدة</h2>
+<input id="ti" maxlength="80" placeholder="اسم الشغلة (مثلاً: تقرير المشروع)">
+<div class="row"><div><div class="mu">الميعاد النهائي</div><input id="du" type="datetime-local"></div>
+<div><div class="mu">محتاجة كام ساعة شغل؟</div><input id="hr" type="number" min="0.5" max="200" step="0.5" value="3"></div></div>
+<p class="er" id="er"></p>
+<button class="btn" data-act="add">ضيف وقسّمها تلقائي</button></div>
+<div id="list"></div>
+<button class="btn g sm" data-act="sum" style="margin:auto;display:block">انسخ ملخص تبعته للمسؤول</button>
+</section>
+<section id="f" hidden>
+<h1>رأيك يفرق</h1>
+<p class="mu">جرّبت الأداة؟ جاوب بصراحة، ومحدّش هيزعل.</p>
+<div class="cd"><h2>تقييمك</h2><div class="stars" id="stars"></div>
+<h2>لو الأداة دي متاحة بكرة، هتستخدمها؟</h2>
+<div class="ch" id="use"><button data-act="use" data-v="أكيد">أكيد</button><button data-act="use" data-v="يمكن">يمكن</button><button data-act="use" data-v="لأ">لأ</button></div>
+<h2>ليه؟</h2><textarea id="why" rows="3" maxlength="500" placeholder="بكلامك إنت"></textarea>
+<h2>إيه اللي لخبطك أو وقفك؟</h2><textarea id="stuck" rows="3" maxlength="500" placeholder="أي حاجة مفهمتهاش من غير شرح"></textarea>
+<button class="btn" data-act="fb">جهّز رأيي للإرسال</button>
+<textarea id="out" rows="8" readonly hidden style="margin-top:12px"></textarea>
+<button class="btn g" data-act="cpfb" id="cpfb" hidden style="margin-top:8px">انسخ الرأي</button></div>
+</section></main><div id="toast"></div>
+<script src="logic.js"></script>
+<script>
+const $=s=>document.querySelector(s),LS='khetta_v1';
+let S={tasks:[],fb:{},t0:null,first:null,theme:null};
+try{const r=JSON.parse(localStorage.getItem(LS));if(r&&typeof r=='object'){S=Object.assign(S,r);S.tasks=Logic.clean(r.tasks);S.fb=r.fb&&typeof r.fb=='object'?r.fb:{}}}catch(e){}
+if(!S.t0)S.t0=Date.now();
+const save=()=>{try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const {ar,fh,rem,verdict,split}=Logic;
+const toast=m=>{const t=$('#toast');t.textContent=m;t.style.opacity=1;setTimeout(()=>t.style.opacity=0,2000)};
+const fmt=ms=>{if(ms<=0)return'الميعاد عدّى';const s=Math.floor(ms/1e3),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return(d?ar(d)+' يوم ':'')+ar(h)+' س '+ar(m)+' د '+ar(s%60)+' ث'};
+function render(){
+const T=S.tasks.slice().sort((a,b)=>(rem(a)?0:1)-(rem(b)?0:1)||a.due-b.due);
+let f=null;for(const t of T){const i=t.steps.findIndex(s=>!s.done);if(i>-1){f={t,i};break}}
+$('#focus').innerHTML=f?`<div class="mu">اعمل دلوقتي</div><div class="big">${esc(f.t.steps[f.i].n)}</div><div class="mu">من «${esc(f.t.title)}» · باقي <span data-due="${f.t.due}">${fmt(f.t.due-Date.now())}</span></div><button class="btn w sm" style="margin-top:12px" data-act="tg" data-t="${f.t.id}" data-i="${f.i}">خلّصتها ✓</button>`:`<div class="big">${T.length?'كله خلصان 🎉':'ابدأ بأول شغلة'}</div><div class="mu">${T.length?'ما فيش حاجة مستنياك.':'ضيف شغلة تحت وأنا أرتبلك اليوم.'}</div>`;
+$('#list').innerHTML=T.map(t=>{const v=verdict(t,Date.now()),n=t.steps.length,d=t.steps.filter(s=>s.done).length;
+return`<div class="cd"><div class="th"><b>${esc(t.title)}</b><span class="bdg ${v[0]}">${v[1]}</span></div>
+<div class="mu">باقي <span data-due="${t.due}">${fmt(t.due-Date.now())}</span></div>
+<div class="pb"><i style="width:${n?d/n*100:0}%"></i></div><div class="mu" style="margin-bottom:6px">${v[2]}</div>
+${t.steps.map((s,i)=>`<div class="st ${s.done?'d':''}"><button class="ck ${s.done?'on':''}" data-act="tg" data-t="${t.id}" data-i="${i}" aria-label="تمّ">${s.done?'✓':''}</button><span>${esc(s.n)}</span><span class="mu" style="flex:none">${fh(s.h)}</span><button class="x" data-act="ds" data-t="${t.id}" data-i="${i}" aria-label="احذف">✕</button></div>`).join('')}
+<div class="as"><input maxlength="60" placeholder="ضيف خطوة بإيدك"><button class="btn sm" data-act="as" data-t="${t.id}">+</button></div>
+<button class="btn g sm" style="margin-top:12px" data-act="dl" data-t="${t.id}">امسح الشغلة</button></div>`}).join('')}
+function add(){const ti=$('#ti').value.trim(),du=new Date($('#du').value).getTime(),h=parseFloat($('#hr').value),e=$('#er');
+const er=Logic.validate(ti,du,h,Date.now());if(er)return e.textContent=er;
+e.textContent='';S.tasks.push({id:Date.now()+Math.random(),title:ti.slice(0,80),due:du,steps:split(h)});
+if(!S.first)S.first=Date.now()-S.t0;$('#ti').value='';toast('اتضافت ✓')}
+function summary(){const L=S.tasks.map(t=>{const v=verdict(t,Date.now());return'• '+t.title+' — '+v[1]+' — '+fmt(t.due-Date.now())});return L.length?'ملخص خطّة\n'+L.join('\n'):'ما فيش شغلات لسه.'}
+function cp(x){try{navigator.clipboard.writeText(x).then(()=>toast('اتنسخ ✓'),()=>toast('انسخه يدوي'))}catch(e){toast('انسخه يدوي')}}
+function stars(){$('#stars').innerHTML=[1,2,3,4,5].map(i=>`<button data-act="star" data-v="${i}" class="${i<=(S.fb.r||0)?'on':''}" aria-label="${i}">★</button>`).join('');document.querySelectorAll('#use button').forEach(b=>b.classList.toggle('on',b.dataset.v===S.fb.u))}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const d=b.dataset,a=d.act,t=S.tasks.find(x=>String(x.id)===d.t);
+if(a=='tab'){document.querySelectorAll('.seg button').forEach(x=>x.classList.toggle('on',x===b));$('#p').hidden=d.v!='p';$('#f').hidden=d.v!='f';return}
+if(a=='theme'){S.theme=(S.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))=='dark'?'light':'dark';document.documentElement.dataset.theme=S.theme;save();return}
+if(a=='sum')return cp(summary());
+if(a=='star'){S.fb.r=+d.v;stars();save();return}
+if(a=='use'){S.fb.u=d.v;stars();save();return}
+if(a=='fb'){const m=S.first?Math.round(S.first/1e3)+' ثانية':'ما ضافش شغلة';S.fb.why=$('#why').value;S.fb.stuck=$('#stuck').value;
+$('#out').value=`تقييم: ${S.fb.r||'—'}/5\nهيستخدمها؟ ${S.fb.u||'—'}\nليه: ${S.fb.why||'—'}\nاللي لخبطه: ${S.fb.stuck||'—'}\nوقت أول شغلة ضافها: ${m}\nعدد الشغلات: ${S.tasks.length}`;$('#out').hidden=false;$('#cpfb').hidden=false;save();return}
+if(a=='cpfb')return cp($('#out').value);
+if(a=='add')add();
+else if(!t)return;
+else if(a=='tg')t.steps[d.i].done=!t.steps[d.i].done;
+else if(a=='ds')t.steps.splice(d.i,1);
+else if(a=='dl')S.tasks=S.tasks.filter(x=>x!==t);
+else if(a=='as'){const i=b.parentNode.querySelector('input'),v=i.value.trim();if(!v)return i.focus();t.steps.push({n:v.slice(0,60),h:1,done:false})}
+save();render()});
+document.addEventListener('keydown',e=>{if(e.key!='Enter')return;if(e.target.closest('.cd')&&e.target.id!='why'&&e.target.id!='stuck'){const b=e.target.closest('.as,.cd');const btn=b.querySelector('.as button')||document.querySelector('[data-act="add"]');if(e.target.closest('.as'))e.target.nextElementSibling.click();else if(['ti','du','hr'].includes(e.target.id))btn.click()}});
+if(S.theme)document.documentElement.dataset.theme=S.theme;
+const z=new Date(Date.now()+864e5);z.setMinutes(z.getMinutes()-z.getTimezoneOffset());$('#du').value=z.toISOString().slice(0,16);
+stars();render();$('#why').value=S.fb.why||'';$('#stuck').value=S.fb.stuck||'';
+setInterval(()=>document.querySelectorAll('[data-due]').forEach(x=>x.textContent=fmt(x.dataset.due-Date.now())),1000);
+setInterval(()=>{if(!document.activeElement.matches('input,textarea'))render()},60000);
+</script></body></html>
